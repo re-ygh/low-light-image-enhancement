@@ -4,7 +4,7 @@
 
 ![Low-light image enhancement pipeline](assets/pipeline.jpeg)
 
-# Low-Light Image Enhancement
+## Overview
 
 A reproducible computer-vision project for enhancing low-light photographs using classical image-processing methods and a residual U-Net implemented in PyTorch.
 
